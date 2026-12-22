@@ -1,0 +1,13 @@
+{
+  "customer_name": "Priya Shetty",
+  "email": "priya.shetty@example.com",
+  "phone_number": "+91 90000 11105",
+  "product_or_service": "Lumo standing lamp",
+  "complaint_category": "Delivery",
+  "issue_description": "The parcel was marked as delivered on 6 December 2026, but the customer states nobody was home and nothing was left at the door.",
+  "resolution_provided": "The courier shared a delivery photo showing a blue door, which was emailed to the customer on 8 December with a request to confirm if it is her address.",
+  "is_complaint": "Yes",
+  "escalation_required": "No",
+  "supporting_document_available": "Yes",
+  "case_status": "Pending Customer"
+}

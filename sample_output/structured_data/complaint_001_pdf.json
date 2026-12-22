@@ -1,0 +1,13 @@
+{
+  "customer_name": "Anjali Menon",
+  "email": "anjali.menon@example.com",
+  "phone_number": "+91 90000 11101",
+  "product_or_service": "SwiftBrew coffee maker",
+  "complaint_category": "Refund",
+  "issue_description": "The customer complained that the refund for her returned coffee maker had not arrived after the store accepted the return.",
+  "resolution_provided": "Refund of Rs. 4,599 processed to the original payment method on 1 December 2026.",
+  "is_complaint": "Yes",
+  "escalation_required": "No",
+  "supporting_document_available": "Yes",
+  "case_status": "Resolved"
+}

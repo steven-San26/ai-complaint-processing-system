@@ -1,0 +1,13 @@
+{
+  "customer_name": "George Mathew",
+  "email": "george.mathew@example.com",
+  "phone_number": "+91 90000 11108",
+  "product_or_service": "VistaView 55-inch television",
+  "complaint_category": "Warranty",
+  "issue_description": "The customer reported vertical lines on the screen within the warranty period, but the claim was rejected after a technician recorded the cause as physical damage. The customer disputed this finding, stating the television has been wall-mounted and never knocked, and has threatened to approach the consumer court.",
+  "resolution_provided": "Technician visited and recorded the cause as physical damage; claim rejected.",
+  "is_complaint": "Yes",
+  "escalation_required": "Yes",
+  "supporting_document_available": "Yes",
+  "case_status": "Open"
+}

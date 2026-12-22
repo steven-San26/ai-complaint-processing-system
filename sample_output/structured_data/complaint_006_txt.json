@@ -1,0 +1,13 @@
+{
+  "customer_name": "Mr Iqbal",
+  "email": null,
+  "phone_number": "+91 90000 11106",
+  "product_or_service": "mixer grinder",
+  "complaint_category": "Product Quality",
+  "issue_description": "The customer's mixer grinder stopped working after about three weeks. The customer visited the store twice but was turned away because he lost the paper bill, though he offered to show UPI payment proof.",
+  "resolution_provided": "Told him the agent would check if UPI proof is acceptable instead of the bill.",
+  "is_complaint": "Yes",
+  "escalation_required": "No",
+  "supporting_document_available": "No",
+  "case_status": "In Progress"
+}

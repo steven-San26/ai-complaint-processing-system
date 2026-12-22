@@ -1,0 +1,13 @@
+{
+  "customer_name": "Fathima Rasheed",
+  "email": "fathima.r@example.com",
+  "phone_number": "+91 90000 11103",
+  "product_or_service": "headphones (order TR-88120)",
+  "complaint_category": "Billing",
+  "issue_description": "The customer's credit card was charged twice for a single order of headphones amounting to ₹2,499 each time. A previous call on the 9th resulted in a promise of a callback that was never fulfilled.",
+  "resolution_provided": null,
+  "is_complaint": "Yes",
+  "escalation_required": "Yes",
+  "supporting_document_available": "Yes",
+  "case_status": "Open"
+}

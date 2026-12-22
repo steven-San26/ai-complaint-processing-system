@@ -1,0 +1,13 @@
+{
+  "customer_name": "Rahul Nair",
+  "email": "rahul.nair@example.com",
+  "phone_number": "+91 90000 11102",
+  "product_or_service": "AquaSpin 7 kg washing machine",
+  "complaint_category": "Product Quality",
+  "issue_description": "The washing machine sparked and gave off a burning smell during its second use. The customer unplugged it and is concerned about safety.",
+  "resolution_provided": "Customer told not to use the machine and a pickup was requested from the service partner.",
+  "is_complaint": "Yes",
+  "escalation_required": "Yes",
+  "supporting_document_available": "Yes",
+  "case_status": "In Progress"
+}

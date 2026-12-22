@@ -1,0 +1,13 @@
+{
+  "customer_name": "Divya Krishnan",
+  "email": "divya.k@example.com",
+  "phone_number": null,
+  "product_or_service": "phone",
+  "complaint_category": "Other",
+  "issue_description": "The customer is expressing a compliment regarding the helpful service provided by Suresh at the Kottayam store.",
+  "resolution_provided": null,
+  "is_complaint": "No",
+  "escalation_required": "No",
+  "supporting_document_available": "No",
+  "case_status": "Closed"
+}

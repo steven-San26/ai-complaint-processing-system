@@ -1,0 +1,13 @@
+{
+  "customer_name": "Thomas Varghese",
+  "email": "thomas.varghese@example.com",
+  "phone_number": null,
+  "product_or_service": "air conditioner",
+  "complaint_category": "Service",
+  "issue_description": "The technician arrived four hours late to install the air conditioner, was rude to the customer's mother, and left without testing the unit, which has not cooled the room since.",
+  "resolution_provided": "A new appointment was offered for 12 December.",
+  "is_complaint": "Yes",
+  "escalation_required": "No",
+  "supporting_document_available": "No",
+  "case_status": "Open"
+}
